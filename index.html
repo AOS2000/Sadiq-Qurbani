@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sadiq Qurbani Portfolio</title>
+<meta name="claude:search" content="UI/UX- und Webdesign-Portfolio von Sadiq Qurbani auf blauem Hintergrund. Beim Öffnen erscheint kurz das Q-Logo groß in der Mitte und fliegt dann ins Menü oben links. Eine Seite mit bildschirmfüllenden Abschnitten untereinander: Start, Overview, About me mit Tool-Icons (HTML, JS, CSS, Figma, Adobe, Illustrator, Photoshop), Selected Works und die Projekte Pandao, Sparr Buddy und Culture in Motion mit Bild, Text und Weiter-Buttons, am Ende eine Seite mit einem großen Contact-Me-Button, der E-Mail und LinkedIn aufklappt. Orange Akzente, Schrift im Code-Stil. Designer-Portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<!-- Intro: Logo erscheint kurz groß in der Mitte und fliegt dann nach oben links ins Menü -->
+<div class="intro" id="intro" aria-hidden="true"><span class="intro-bg" id="ibg"></span><img id="ilogo" src="assets/logo-q.png" alt="" width="292" height="309"></div>
+<header>
+  <div class="bar">
+    <a class="logo" href="#start"><img id="hlogo" src="assets/logo-q.png" alt="Logo Q" width="292" height="309">Sadiq Qurbani</a>
+    <nav id="nav">
+      <a href="#start">Start</a>
+      <a href="#overview">Overview</a>
+      <a href="#about">About me</a>
+      <a href="#works">Selected Works</a>
+      <a href="#pandao">Pandao</a>
+      <a href="#sparr-buddy">Sparr Buddy</a>
+      <a href="#culture-in-motion">Culture in Motion</a>
+      <a href="#contact">Contact Me</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="start">
+    <div class="two">
+      <div>
+        <p class="kicker">Portfolio</p>
+        <h1>UI/UX<br>Webdesign</h1>
+        <a class="cta" href="#overview">Explore <span>→</span></a>
+      </div>
+      <img class="photo" src="assets/foto-skizzen.webp" alt="Skizzen von App-Screens auf Papier, daneben Stifte und Geodreieck" width="760" height="1645">
+    </div>
+  </section>
+
+  <section id="overview">
+    <span class="meta">Page 02</span>
+    <h2 class="tab">Content &amp; Overview</h2>
+    <div class="two">
+    <ul class="pills" id="pills">
+      <li><a href="#about">About me</a></li>
+      <li><a href="#works">Selected Works</a></li>
+      <li><a href="#pandao">Pandao</a></li>
+      <li><a href="#sparr-buddy">Sparr Buddy</a></li>
+      <li><a href="#culture-in-motion">Culture in Motion</a></li>
+      <li><a href="#contact">Contact Me</a></li>
+    </ul>
+      <img class="photo" src="assets/foto-skizzen.webp" alt="" width="760" height="1645">
+    </div>
+  </section>
+
+  <section id="about">
+    <span class="meta">Page 03</span>
+    <h2 class="tab">About Me</h2>
+    <div class="two">
+      <div class="portrait">Platz für dein Foto</div>
+      <div>
+        <p>Hier kommt dein Text über dich hin: wer du bist, was dich am UI/UX-Design reizt und woran du gerade arbeitest.</p>
+        <p class="note">Platzhalter, in der Vorlage ist dieser Teil noch leer.</p>
+      </div>
+    </div>
+    <div class="tools">
+      <h3 class="tools-h">Tools &amp; Skills</h3>
+      <ul class="toolrow">
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg></span>HTML</li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg></span>JS</li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg></span>CSS</li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></svg></span>Figma</li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.966 22.624l-1.69-4.281H8.122l3.892-9.144 5.662 13.425zM8.884 1.376H0v21.248zm15.116 0h-8.884L24 22.624Z"/></svg></span>Adobe</li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.53 10.73c-.1-.31-.19-.61-.29-.92-.1-.31-.19-.6-.27-.89-.08-.28-.15-.54-.22-.78h-.02c-.09.43-.2.86-.34 1.29-.15.48-.3.98-.46 1.48-.14.51-.29.98-.44 1.4h2.54c-.06-.211-.14-.46-.23-.721-.09-.269-.18-.559-.27-.859zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zM14.7 16.83h-2.091c-.069.01-.139-.04-.159-.11l-.82-2.38H7.91l-.76 2.35c-.02.09-.1.15-.19.141H5.08c-.11 0-.14-.061-.11-.18L8.19 7.38c.03-.1.06-.21.1-.33.04-.21.06-.43.06-.65-.01-.05.03-.1.08-.11h2.59c.08 0 .12.03.13.08l3.65 10.3c.03.109 0 .16-.1.16zm3.4-.15c0 .11-.039.16-.129.16H16.01c-.1 0-.15-.061-.15-.16v-7.7c0-.1.041-.14.131-.14h1.98c.09 0 .129.05.129.14v7.7zm-.209-9.03c-.231.24-.571.37-.911.35-.33.01-.65-.12-.891-.35-.23-.25-.35-.58-.34-.92-.01-.34.12-.66.359-.89.242-.23.562-.35.892-.35.391 0 .689.12.91.35.22.24.34.56.33.89.01.34-.11.67-.349.92z"/></svg></span>Illustrator</li>
+        <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2-.26 0-.49 0-.68.01-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03.01-.31-.07-.62-.23-.89-.17-.26-.41-.46-.7-.57zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.391 11.65c-.399.56-.959.98-1.609 1.22-.68.25-1.43.34-2.25.34-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11.17 0 .33 0 .56-.01.24-.01.49-.01.76-.02s.56-.01.87-.02c.31-.01.61-.01.91-.01.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.149.42.229.85.229 1.3.001.86-.199 1.57-.6 2.13zm7.091 3.89c-.28.4-.671.709-1.12.891-.49.209-1.09.318-1.811.318-.459 0-.91-.039-1.359-.129-.35-.061-.7-.17-1.02-.32-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09.029-.02.06-.01.09.01.39.23.8.391 1.24.49.379.1.779.15 1.18.15.38 0 .65-.051.83-.141.16-.07.27-.24.27-.42 0-.141-.08-.27-.24-.4-.16-.129-.489-.279-.979-.471-.51-.18-.979-.42-1.42-.719-.31-.221-.569-.51-.761-.85-.159-.32-.239-.67-.229-1.021 0-.43.12-.84.341-1.21.25-.4.619-.72 1.049-.92.469-.239 1.059-.349 1.769-.349.41 0 .83.03 1.24.09.3.04.59.12.86.23.039.01.08.05.1.09.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1-.09.02-.14.02-.18 0-.3-.16-.62-.27-.96-.34-.37-.08-.74-.13-1.12-.13-.2-.01-.41.02-.601.07-.129.03-.24.1-.31.2-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27.229.12.47.23.709.33.541.18 1.061.43 1.541.73.33.209.6.49.789.83.16.318.24.67.23 1.029.011.471-.129.94-.389 1.331z"/></svg></span>Photoshop</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="works">
+    <span class="meta">Page 04</span>
+    <h2 class="tab">Selected Works</h2>
+    <div class="works">
+      <a class="work" href="#pandao"><img src="assets/logo-pandao.webp" alt="Logo Pandao" width="257" height="144"><span class="pill"><b>Pandao</b><br>Branding und App-Design</span></a>
+      <a class="work" href="#sparr-buddy"><img src="assets/logo-sparr.webp" alt="Logo Sparr Buddy" width="257" height="144"><span class="pill"><b>Sparr Buddy</b><br>UI/UX Case Study, Mobile App</span></a>
+      <a class="work" href="#culture-in-motion"><img src="assets/logo-cim.webp" alt="Logo Culture in Motion" width="257" height="144"><span class="pill"><b>Culture in Motion</b><br>Webseite im Team</span></a>
+    </div>
+  </section>
+
+  <section id="pandao" class="proj p-pandao">
+    <span class="meta">Page 05</span>
+    <h2 class="tab">Pandao</h2>
+    <div class="two">
+      <div>
+        <h3>Pandao – Gemeinsam lernt es sich leichter</h3>
+        <p>Bei Pandao habe ich ein komplettes Erscheinungsbild gestaltet, vom Logo über die Illustration bis zum fertigen App-Design. Dabei habe ich gelernt, dass gutes Design Zeit braucht: Ich habe Details immer wieder überarbeitet, bis alles stimmig war und sich für die Nutzer:innen einfach und klar anfühlt.</p>
+      </div>
+      <img class="shot" src="assets/pandao.webp" alt="Präsentation des Projekts Pandao" width="1400" height="820" loading="lazy">
+    </div>
+    <div class="pager">
+      <a href="#works">← Selected Works</a>
+      <a href="#sparr-buddy">Nächstes Projekt:<b>Sparr Buddy</b>&nbsp;→</a>
+    </div>
+  </section>
+
+  <section id="sparr-buddy" class="proj p-sparr-buddy">
+    <span class="meta">Page 06</span>
+    <h2 class="tab">Sparr Buddy</h2>
+    <div class="two">
+      <div>
+        <h3>Sparr Buddy – Mein Einstieg ins UI/UX-Design</h3>
+        <p>Bei Sparr Buddy habe ich eine App gestaltet, mit der Kampfsportler:innen ihren passenden Sparringspartner finden. Ausgehend von einfachen Wireframes habe ich das Design Schritt für Schritt verfeinert, bis ein klares, durchdachtes Ergebnis entstanden ist. Es war mein erstes Projekt in Figma, und ich habe mich schnell eingearbeitet.</p>
+      </div>
+      <img class="shot" src="assets/sparr-buddy.webp" alt="Präsentation des Projekts Sparr Buddy" width="1400" height="820" loading="lazy">
+    </div>
+    <div class="pager">
+      <a href="#works">← Selected Works</a>
+      <a href="#culture-in-motion">Nächstes Projekt:<b>Culture in Motion</b>&nbsp;→</a>
+    </div>
+  </section>
+
+  <section id="culture-in-motion" class="proj p-culture-in-motion">
+    <span class="meta">Page 07</span>
+    <h2 class="tab">Culture in Motion</h2>
+    <div class="two">
+      <div>
+        <h3>Culture in Motion</h3>
+        <p>Culture in Motion war für mich vor allem ein Teamerlebnis. Das Frontend haben wir gemeinsam gestaltet, und die Zusammenarbeit war einfach brillant. Aus unseren vielen Ideen ist ein gemeinsamer Stil entstanden, auf den ich stolz bin.</p>
+      </div>
+      <img class="shot" src="assets/culture-in-motion.webp" alt="Präsentation des Projekts Culture in Motion" width="1400" height="820" loading="lazy">
+    </div>
+    <div class="pager">
+      <a href="#works">← Selected Works</a>
+      <a href="#contact">Weiter:<b>Contact Me</b>&nbsp;→</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <span class="meta">Page 08</span>
+    <div class="cbox">
+      <button class="cbtn" id="cbtn" type="button" aria-expanded="false" aria-controls="copts">Contact Me</button>
+      <ul class="copts" id="copts" hidden>
+        <li><a id="mail" href="mailto:deine@email.at"><span>E-Mail</span>deine@email.at</a></li>
+        <li><a href="https://www.linkedin.com/" rel="noopener"><span>LinkedIn</span>linkedin.com/in/dein-name</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Sadiq Qurbani</footer>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+/* ===== Farben und Schriften (aus der Figma-Vorlage + Vorgaben) ===== */
+:root{
+  --ink:#D0E1F9;      /* Textfarbe */
+  --orange:#FF8000;   /* Akzent + Rahmen aktive Option */
+  --hover:#002941;    /* Hover Menü + Logo */
+  --tab:#4d648d;      /* Hintergrund der Titel-Tabs */
+  --pill:rgba(0,41,65,.25);
+  --head:'Cinzel',serif;
+  /* "Code Saver" (Dharma Type) ist eine Kaufschrift. Ist sie eingebunden, wird sie genutzt, sonst IBM Plex Mono. */
+  --body:'Code Saver','IBM Plex Mono',ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;min-width:0}
+/* Jede Seite füllt genau einen Bildschirm und rastet beim Scrollen/Swipen ein */
+html{--hh:64px;scroll-behavior:smooth;scroll-padding-top:var(--hh);scroll-snap-type:y proximity}
+@media(min-height:600px) and (min-width:700px){html{scroll-snap-type:y mandatory}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;color:var(--ink);font:17px/1.55 var(--body);overflow-x:clip;
+  background:#5a729c;
+}
+/* Hintergrund: Mikes Bild, fest hinter allen Seiten. Es bleibt stehen, die Inhalte laufen darüber, dadurch wirkt er endlos.
+   Leichte Abdunkelung, damit die helle Schrift gut lesbar bleibt. */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(rgba(16,30,58,.28),rgba(16,30,58,.28)),url("../assets/hintergrund.webp") center/cover no-repeat}
+a{color:inherit}
+img{display:block;max-width:100%}
+
+/* ===== Kopfzeile ===== */
+header{position:sticky;top:0;z-index:5;background:rgba(34,53,93,.92);backdrop-filter:blur(6px);border-bottom:1px solid rgba(208,225,249,.12)}
+.bar{max-width:1400px;margin:auto;padding:8px 20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--orange);padding:4px 12px 4px 4px;border-radius:999px;transition:background .15s}
+.logo img{width:44px;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:2px}
+nav a,.pills a{text-decoration:none;border:2px solid transparent;border-radius:999px;transition:background .15s}
+nav a{padding:8px 11px;min-height:44px;display:inline-flex;align-items:center;font-size:14px;white-space:nowrap}
+/* Hover: Dunkelblau #002941, nur beim Hover (Menü, Logo, Übersicht) */
+nav a:hover,.logo:hover,.pills a:hover,.work:hover .pill,.cta:hover{background:var(--hover)}
+/* Angeklickte Option: oranger Rahmen rund um den Text */
+nav a.on,.pills a.on{border-color:var(--orange)}
+a:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+
+/* ===== Abschnitte im Stil der Folien ===== */
+main{max-width:1240px;margin:auto;padding:0 20px}
+section{min-height:calc(100vh - var(--hh));min-height:calc(100svh - var(--hh));scroll-snap-align:start;scroll-snap-stop:always;padding:64px 0 40px;display:grid;align-content:center;gap:40px;position:relative}
+footer{scroll-snap-align:end}
+.tab{justify-self:start;background:var(--tab);color:var(--orange);font:400 clamp(28px,4.5vw,45px)/1.15 var(--body);padding:4px 18px 6px;border-radius:15px;margin:0}
+.meta{position:absolute;top:20px;right:0;background:var(--tab);color:var(--orange);font-size:15px;padding:1px 8px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:48px;align-items:center}
+
+/* Start */
+#start .two{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+#start h1{font:400 clamp(48px,8vw,96px)/1.15 var(--body);color:var(--orange);margin:0}
+#start .kicker{color:var(--orange);margin:0 0 16px}
+.photo{object-position:50% 58%;justify-self:center;width:min(100%,380px);height:auto;max-height:calc(100svh - var(--hh) - 120px);aspect-ratio:255/382;object-fit:cover;box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.cta{display:inline-flex;align-items:center;gap:14px;margin-top:28px;text-decoration:none;color:var(--orange);background:var(--tab);padding:4px 16px;min-height:44px;border-radius:4px;font-size:20px}
+.cta span{color:var(--ink);font-size:32px;line-height:1}
+
+/* Übersicht (Content & Overview) */
+/* Overview: alle Optionen gleich breit und gleich hoch, sauber untereinander */
+.pills{display:grid;gap:16px;width:min(100%,520px);padding:0;margin:0;list-style:none}
+.pills a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;padding:8px 28px;background:var(--pill);font-size:clamp(20px,2.6vw,28px)}
+.pills a::after{content:"→";color:var(--orange)}
+
+/* About me */
+.portrait{width:min(100%,300px);aspect-ratio:3/4;background:#c4c4c4;display:grid;place-items:center;color:#4d648d;font-size:14px;justify-self:center}
+.note{font-size:14px;opacity:.65}
+
+/* Selected Works */
+.works{display:grid;gap:28px}
+.work{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:28px;align-items:center;text-decoration:none}
+.work img{width:180px;aspect-ratio:257/144;object-fit:contain;border-radius:20px}
+.work .pill{background:var(--pill);border-radius:40px;padding:18px 28px;font-size:20px;border:2px solid transparent;transition:background .15s}
+.work .pill b{color:var(--orange);font-weight:500}
+
+/* Projekte: jedes Projekt hat einen eigenen Hintergrund (--pbg), über den endlosen Hintergrund gelegt */
+/* Projekt-Hintergrund geht über die ganze Bildschirmbreite */
+.proj{border-image:var(--pbg) fill 0/0/0 100vw}
+.proj h3,.proj .h3{font:900 clamp(24px,3.4vw,34px)/1.2 var(--head);margin:0 0 16px;color:var(--ink)}
+.proj p{margin:0;max-width:56ch}
+.shot{border-radius:32px;width:100%;height:auto;max-height:calc(100svh - var(--hh) - 220px);object-fit:contain;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.p-pandao{--pbg:linear-gradient(160deg,rgba(15,70,72,.45),rgba(15,70,72,0) 70%)}
+.p-sparr-buddy{--pbg:linear-gradient(160deg,rgba(255,128,0,.16),rgba(0,0,0,.25) 75%)}
+.p-culture-in-motion{--pbg:linear-gradient(160deg,rgba(150,80,220,.30),rgba(255,140,120,.10) 80%)}
+
+footer{max-width:1240px;margin:auto;padding:28px 20px 40px;font-size:14px;color:var(--orange)}
+@media(max-width:600px){.meta{display:none}.work{grid-template-columns:110px minmax(0,1fr);gap:16px}.work img{width:110px}}
+
+/* Buttons unter jedem Projekt */
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.pager a{display:inline-flex;align-items:center;min-height:44px;padding:8px 20px;border-radius:999px;background:var(--pill);text-decoration:none;border:2px solid transparent;transition:background .15s}
+.pager a:hover{background:var(--hover)}
+.pager b{color:var(--orange);font-weight:500;margin-left:.4em}
+
+/* Tools & Skills (About me): Icons von Simple Icons, einfarbig im Portfolio-Stil */
+.tools{display:grid;gap:16px}
+.tools-h{font:400 22px var(--body);color:var(--orange);margin:0}
+.toolrow{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:18px}
+.toolrow li{display:grid;justify-items:center;gap:8px;font-size:14px;width:84px;text-align:center}
+.ico{display:grid;place-items:center;width:72px;height:72px;border-radius:20px;background:var(--pill);border:2px solid rgba(208,225,249,.12);transition:background .15s}
+.ico svg{width:34px;height:34px;fill:var(--ink);transition:fill .15s}
+.toolrow li:hover .ico{background:var(--hover)}
+.toolrow li:hover svg{fill:var(--orange)}
+@media(max-width:600px){.toolrow{gap:10px}.toolrow li{width:64px;font-size:12px}.ico{width:56px;height:56px;border-radius:16px}.ico svg{width:26px;height:26px}}
+
+/* Contact Me: nur ein großer Button, beim Klick erscheinen E-Mail und LinkedIn */
+.cbox{display:grid;justify-items:center;gap:28px}
+.cbtn{font:400 clamp(36px,7vw,80px)/1.1 var(--body);color:var(--orange);background:var(--tab);border:3px solid transparent;border-radius:28px;padding:16px 44px;cursor:pointer;transition:background .15s}
+.cbtn:hover{background:var(--hover)}
+.cbtn[aria-expanded="true"]{border-color:var(--orange)}
+.cbtn:focus-visible{outline:2px solid var(--orange);outline-offset:4px}
+.copts{list-style:none;margin:0;padding:0;display:grid;gap:14px;width:min(100%,520px)}
+.copts a{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;min-height:56px;padding:10px 26px;border-radius:999px;background:var(--pill);text-decoration:none;font-size:18px;overflow-wrap:anywhere;border:2px solid transparent;transition:background .15s}
+.copts a:hover{background:var(--hover)}
+.copts span{color:var(--orange);min-width:5.5em}
+
+/* Intro: Logo kurz groß in der Mitte, danach fliegt es ins Menü (Steuerung in ts/main.ts) */
+.intro{position:fixed;inset:0;z-index:50;display:grid;place-items:center;
+  animation:intro-safety 0s 4s forwards}
+.intro-bg{position:absolute;inset:0;background:linear-gradient(rgba(16,30,58,.28),rgba(16,30,58,.28)),url("../assets/hintergrund.webp") center/cover no-repeat,#5a729c}
+/* Sicherheit: .intro verschwindet spätestens nach 4 s, falls JS fehlt */
+.intro img{position:relative;width:min(42vw,200px);height:auto;animation:intro-pop .5s cubic-bezier(.2,.8,.2,1.2) both;transform-origin:center}
+.intro.done{display:none}
+html.intro-on #hlogo{opacity:0}
+@keyframes intro-pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes intro-safety{to{visibility:hidden;opacity:0}}
+@media(prefers-reduced-motion:reduce){.intro{display:none}html.intro-on #hlogo{opacity:1}}
